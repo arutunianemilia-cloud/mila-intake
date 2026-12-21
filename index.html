@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Emilia "Mila" Arutunian, Esq. | Direct Case Intake | Antonyan Miranda, LLP</title>
-<meta name="description" content="Contact Emilia &quot;Mila&quot; Arutunian, Esq. directly for a free, confidential California employment law case assessment. English, Spanish &amp; Russian. No fee unless we win.">
+<title>Emilia "Mila" Arutunian, Esq. | Employment Law &amp; Personal Injury Intake | Antonyan Miranda, LLP</title>
+<meta name="description" content="Contact Emilia &quot;Mila&quot; Arutunian, Esq. directly for a free, confidential California employment law or personal injury case assessment. English, Spanish &amp; Russian. No fee unless we win.">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0B1628">
-<meta property="og:title" content="Emilia &quot;Mila&quot; Arutunian, Esq. | Direct Case Intake">
+<meta property="og:title" content="Emilia &quot;Mila&quot; Arutunian, Esq. | Employment Law &amp; Personal Injury Intake">
 <meta property="og:description" content="Free case assessment. No fee unless we win. English • Español • Русский. Antonyan Miranda, LLP, San Diego, CA.">
 <meta property="og:image" content="mila-headshot.jpg">
 <meta property="og:type" content="website">
@@ -242,6 +242,14 @@
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none !important}}
   @media print{.sticky,.topbar,.qr-actions,.hero-cta{display:none !important}}
 
+  /* Case type selector */
+  .case-type{margin:0 0 22px;padding:16px 16px 14px;border:1px solid rgba(201,168,76,.55);border-radius:14px;background:linear-gradient(180deg,#FFFCF5,#FAF4E6)}
+  .case-type label{display:block;font-family:var(--serif);font-size:1.45rem;font-weight:600;color:var(--navy);margin-bottom:8px;line-height:1.1}
+  .case-type select{background-color:#fff;border-color:var(--gold);font-weight:600;color:var(--navy);min-height:52px}
+  .case-type .case-help{margin:8px 0 0;font-size:.82rem;color:var(--muted)}
+  .qs-block[hidden]{display:none !important}
+  input[type=date]{width:100%;font:400 16px/1.4 var(--sans);color:var(--ink);background:var(--ivory);border:1px solid #D8CFBC;border-radius:12px;padding:12px 14px;min-height:50px;transition:border-color .15s,box-shadow .15s}
+
   /* Mobile hero: compact stacked layout so name, title, firm, portrait and CTA fit on the first screen */
   @media (max-width: 959px){
     .hero-grid{gap:14px;padding:16px 0 26px}
@@ -294,14 +302,14 @@
       <span><span class="bt">Antonyan Miranda, LLP</span><span class="bs">San Diego, California</span></span>
     </a>
     <span class="langs" lang="en">English • Español • Русский</span>
-    <a class="btn btn-outline mail" href="mailto:emilia@antonyanmiranda.com?subject=Direct%20Case%20Inquiry%20for%20Emilia%20Arutunian">Email Emilia Directly</a>
+    <a class="btn btn-outline mail" href="mailto:arutunianemilia@gmail.com?subject=Direct%20Case%20Inquiry%20for%20Emilia%20Arutunian">Email Emilia Directly</a>
   </div>
 </header>
 
 <div class="hero" id="top">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <div class="eyebrow">Direct Client Intake • California Employment Law</div>
+      <div class="eyebrow">Direct Client Intake • California Employment Law &amp; Personal Injury</div>
       <h1>Emilia <span class="nick">“Mila”</span> Arutunian<span class="esq">,&nbsp;Esq.</span></h1>
       <hr class="rule">
       <p class="role">Partner &amp; Director of Employment Law Litigation &amp; Personal Injury Relations</p>
@@ -312,7 +320,7 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
           Start My Free Case Assessment
         </a>
-        <a class="btn btn-outline" href="mailto:emilia@antonyanmiranda.com?subject=Direct%20Case%20Inquiry%20for%20Emilia%20Arutunian">
+        <a class="btn btn-outline" href="mailto:arutunianemilia@gmail.com?subject=Direct%20Case%20Inquiry%20for%20Emilia%20Arutunian">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
           Email Emilia Directly
         </a>
@@ -352,13 +360,22 @@
       <div class="section-head">
         <div class="eyebrow">Confidential Direct Intake</div>
         <h2>Tell Emilia What Happened</h2>
-        <p>Complete this short questionnaire. When you submit, your inquiry is prepared as an email addressed <strong>directly to Emilia</strong> at emilia@antonyanmiranda.com. Nothing is stored on this website.</p>
+        <p>Complete this short questionnaire. When you submit, your inquiry is prepared as an email addressed <strong>directly to Emilia</strong> at arutunianemilia@gmail.com. Nothing is stored on this website.</p>
       </div>
 
       <div class="intake-layout">
         <div>
           <form class="card form-card" id="intakeForm" novalidate>
             <div class="src-pill" id="srcPill">Referral source: Direct</div>
+
+            <div class="case-type">
+              <label for="caseType">Type of Case <span class="req" aria-hidden="true">*</span></label>
+              <select id="caseType" name="caseType" aria-describedby="caseHelp">
+                <option value="employment" selected>Employment Law</option>
+                <option value="pi">Personal Injury (PI)</option>
+              </select>
+              <p class="case-help" id="caseHelp">Choose Employment Law or Personal Injury (PI) to see the questions for your situation.</p>
+            </div>
 
             <fieldset>
               <legend><span class="num">01</span> Your Contact Information</legend>
@@ -385,7 +402,7 @@
                     <option value="Русский">Русский</option>
                   </select>
                 </div>
-                <div class="field">
+                <div class="field" id="employerField">
                   <label for="employer">Employer Name <span class="opt">(optional)</span></label>
                   <input type="text" id="employer" name="employer" autocomplete="organization">
                 </div>
@@ -396,6 +413,7 @@
               </div>
             </fieldset>
 
+            <div class="qs-block" id="empBlock" data-case="employment">
             <fieldset>
               <legend><span class="num">02</span> Quick Screening Questions</legend>
               <div class="qs">
@@ -450,6 +468,83 @@
               </div>
             </fieldset>
 
+            </div>
+
+            <div class="qs-block" id="piBlock" data-case="pi" hidden>
+            <fieldset>
+              <legend><span class="num">02</span> Personal Injury Details</legend>
+              <div class="grid2">
+                <div class="field">
+                  <label for="piType">Type of Incident <span class="req" aria-hidden="true">*</span></label>
+                  <select id="piType" name="piType" required aria-required="true" aria-describedby="errPiType">
+                    <option value="" selected disabled>Select the type of incident</option>
+                    <option value="Car / Auto Accident">Car / Auto Accident</option>
+                    <option value="Truck / Commercial Vehicle Accident">Truck / Commercial Vehicle Accident</option>
+                    <option value="Rideshare (Uber / Lyft) Accident">Rideshare (Uber / Lyft) Accident</option>
+                    <option value="Motorcycle Accident">Motorcycle Accident</option>
+                    <option value="Pedestrian / Bicycle Accident">Pedestrian / Bicycle Accident</option>
+                    <option value="Slip &amp; Fall / Premises Liability">Slip &amp; Fall / Premises Liability</option>
+                    <option value="Dog Bite">Dog Bite</option>
+                    <option value="Wrongful Death / Catastrophic Injury">Wrongful Death / Catastrophic Injury</option>
+                    <option value="Other Personal Injury">Other Personal Injury</option>
+                  </select>
+                  <div class="err" id="errPiType">Please select the type of incident.</div>
+                </div>
+                <div class="field">
+                  <label for="piDate">Date of Incident <span class="opt">(approximate is fine)</span></label>
+                  <input type="date" id="piDate" name="piDate">
+                </div>
+                <div class="field">
+                  <label for="piLocation">City / County in California <span class="opt">(where it happened)</span></label>
+                  <input type="text" id="piLocation" name="piLocation" placeholder="e.g., Escondido, San Diego County">
+                </div>
+              </div>
+              <div class="qs" style="margin-top:14px">
+                <div class="q" role="radiogroup" aria-labelledby="piMedl">
+                  <p id="piMedl">Were you injured, and have you received medical treatment?</p>
+                  <div class="pills">
+                    <label class="pill"><input type="radio" name="piMed" value="Yes — ER / Hospital"><span>Yes — ER / Hospital</span></label>
+                    <label class="pill"><input type="radio" name="piMed" value="Yes — Urgent Care / Doctor / Chiropractor"><span>Yes — Urgent Care / Doctor / Chiropractor</span></label>
+                    <label class="pill"><input type="radio" name="piMed" value="Injured — haven’t seen a doctor yet"><span>Injured — haven’t seen a doctor yet</span></label>
+                    <label class="pill"><input type="radio" name="piMed" value="Unsure / Not yet"><span>Unsure / Not yet</span></label>
+                  </div>
+                </div>
+                <div class="q" role="radiogroup" aria-labelledby="piReportl">
+                  <p id="piReportl">Was a police or incident report filed?</p>
+                  <div class="pills">
+                    <label class="pill"><input type="radio" name="piReport" value="Yes"><span>Yes</span></label>
+                    <label class="pill"><input type="radio" name="piReport" value="No"><span>No</span></label>
+                    <label class="pill"><input type="radio" name="piReport" value="Unsure"><span>Unsure</span></label>
+                  </div>
+                </div>
+                <div class="q" role="radiogroup" aria-labelledby="piInsl">
+                  <p id="piInsl">Has an insurance company contacted you or offered a settlement?</p>
+                  <div class="pills">
+                    <label class="pill"><input type="radio" name="piIns" value="Yes — offered a settlement"><span>Yes — offered a settlement</span></label>
+                    <label class="pill"><input type="radio" name="piIns" value="Yes — contacted me, no offer yet"><span>Yes — contacted me, no offer yet</span></label>
+                    <label class="pill"><input type="radio" name="piIns" value="No"><span>No</span></label>
+                    <label class="pill"><input type="radio" name="piIns" value="Unsure"><span>Unsure</span></label>
+                  </div>
+                </div>
+                <div class="q" role="radiogroup" aria-labelledby="piAttl">
+                  <p id="piAttl">Do you currently have an attorney for this incident?</p>
+                  <div class="pills">
+                    <label class="pill"><input type="radio" name="piAtt" value="No"><span>No</span></label>
+                    <label class="pill"><input type="radio" name="piAtt" value="Yes — looking for a second opinion / new counsel"><span>Yes — looking for a second opinion / new counsel</span></label>
+                  </div>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend><span class="num">03</span> Your Story</legend>
+              <div class="field">
+                <label for="piSummary">Briefly describe what happened and your injuries <span class="opt">(optional)</span></label>
+                <textarea id="piSummary" name="piSummary" placeholder="Briefly describe how the incident happened, who was involved, your injuries, and any treatment you have received."></textarea>
+              </div>
+            </fieldset>
+            </div>
+
             <fieldset>
               <legend><span class="num">04</span> Relevant Documents <span class="opt">(optional)</span></legend>
               <div class="filebox">
@@ -458,7 +553,7 @@
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.5l-8.5 8.5a5.5 5.5 0 0 1-7.8-7.8L13 4.9a3.7 3.7 0 0 1 5.2 5.2l-8.2 8.2a1.8 1.8 0 0 1-2.6-2.6L15 8"/></svg>
                   Choose Documents
                 </label>
-                <p class="ftypes">PDF, DOC, DOCX, JPG, PNG, or HEIC. For example: termination letter, severance agreement, PIP, or leave paperwork.</p>
+                <p class="ftypes" id="docHelp">PDF, DOC, DOCX, JPG, PNG, or HEIC. For example: offer letter, severance agreement, PIP, termination notice, or HR emails/texts.</p>
                 <ul class="filelist" id="fileList" aria-live="polite"></ul>
                 <div class="attach-note" id="attachNote">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
@@ -479,7 +574,7 @@
 
             <div class="submit-row">
               <button type="submit" class="btn btn-gold">Prepare My Email to Emilia</button>
-              <p class="privacy">Your answers are only placed into an email draft to emilia@antonyanmiranda.com. Nothing is submitted to or stored on this site.</p>
+              <p class="privacy">Your answers are only placed into an email draft to arutunianemilia@gmail.com. Nothing is submitted to or stored on this site.</p>
             </div>
           </form>
 
@@ -487,14 +582,14 @@
             <div class="ok" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
             <h2>Your Inquiry Is Ready</h2>
             <p class="lead">One last step: open the pre-filled email and press <strong>Send</strong> in your email app so it reaches Emilia directly.</p>
-            <p class="to-line">To: <strong>emilia@antonyanmiranda.com</strong> &nbsp;•&nbsp; <span id="confirmSrc"></span></p>
+            <p class="to-line">To: <strong>arutunianemilia@gmail.com</strong> &nbsp;•&nbsp; <span id="confirmSrc"></span></p>
             <pre class="summary-box" id="summaryBox"></pre>
             <div class="attach-note" id="confirmAttach" style="margin:0 0 16px">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.5l-8.5 8.5a5.5 5.5 0 0 1-7.8-7.8L13 4.9a3.7 3.7 0 0 1 5.2 5.2l-8.2 8.2a1.8 1.8 0 0 1-2.6-2.6L15 8"/></svg>
               <span id="confirmAttachText"></span>
             </div>
             <div class="confirm-actions">
-              <a class="btn btn-gold" id="mailtoBtn" href="mailto:emilia@antonyanmiranda.com">
+              <a class="btn btn-gold" id="mailtoBtn" href="mailto:arutunianemilia@gmail.com">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
                 Open Pre-Filled Email to Emilia
               </a>
@@ -505,7 +600,7 @@
               <div class="copied" id="copyStatus" role="status"></div>
               <button type="button" class="backlink" id="editBtn">← Edit my answers</button>
             </div>
-            <p class="privacy" style="text-align:left;margin-top:12px">If the email button doesn’t open your mail app, tap <em>Copy Inquiry Summary</em> and paste it into a new email to <strong>emilia@antonyanmiranda.com</strong>.</p>
+            <p class="privacy" style="text-align:left;margin-top:12px">If the email button doesn’t open your mail app, tap <em>Copy Inquiry Summary</em> and paste it into a new email to <strong>arutunianemilia@gmail.com</strong>.</p>
           </div>
         </div>
 
@@ -514,10 +609,10 @@
             <div class="eyebrow">Direct Email</div>
             <h2>Scan to Email Emilia Directly</h2>
             <p>Point your phone’s camera at the code to open a new email to Emilia.</p>
-            <div class="qr-frame"><canvas id="qrCanvas" role="img" aria-label="QR code that opens an email to emilia@antonyanmiranda.com"></canvas></div>
-            <a class="qr-email" href="mailto:emilia@antonyanmiranda.com?subject=Direct%20Case%20Inquiry%20for%20Emilia%20Arutunian">emilia@antonyanmiranda.com</a>
+            <div class="qr-frame"><canvas id="qrCanvas" role="img" aria-label="QR code that opens an email to arutunianemilia@gmail.com"></canvas></div>
+            <a class="qr-email" href="mailto:arutunianemilia@gmail.com?subject=Direct%20Case%20Inquiry%20for%20Emilia%20Arutunian">arutunianemilia@gmail.com</a>
             <div class="qr-actions">
-              <a class="btn btn-gold" href="mailto:emilia@antonyanmiranda.com?subject=Direct%20Case%20Inquiry%20for%20Emilia%20Arutunian">Email Emilia Directly</a>
+              <a class="btn btn-gold" href="mailto:arutunianemilia@gmail.com?subject=Direct%20Case%20Inquiry%20for%20Emilia%20Arutunian">Email Emilia Directly</a>
               <button type="button" class="btn btn-outline" id="downloadQr">Download QR PNG</button>
             </div>
           </div>
@@ -530,7 +625,7 @@
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><strong>Free Case Assessment</strong> of your situation.</span></li>
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><strong>No Fee Unless We Win.</strong> We don’t charge anything until we win.</span></li>
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Help available in <strong>English, Spanish, and Russian</strong>.</span></li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Serving employees across <strong>California</strong> from Antonyan Miranda, LLP in San Diego.</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Helping employees and injury victims across <strong>California</strong> from Antonyan Miranda, LLP in San Diego.</span></li>
             </ul>
           </div>
         </aside>
@@ -555,7 +650,7 @@
     <div class="ffirm">Partner &amp; Director of Employment Law Litigation &amp; Personal Injury Relations</div>
     <div>Antonyan Miranda, LLP — San Diego, California</div>
     <div class="flang">English • Español • Русский</div>
-    <div style="margin-top:12px">Email Emilia directly: <a href="mailto:emilia@antonyanmiranda.com?subject=Direct%20Case%20Inquiry%20for%20Emilia%20Arutunian">emilia@antonyanmiranda.com</a></div>
+    <div style="margin-top:12px">Email Emilia directly: <a href="mailto:arutunianemilia@gmail.com?subject=Direct%20Case%20Inquiry%20for%20Emilia%20Arutunian">arutunianemilia@gmail.com</a></div>
     <div class="legal">
       <div><strong>Attorney Advertising.</strong> This page is for general informational purposes only and is not legal advice. Prior results do not guarantee a similar outcome.</div>
       <div><strong>No Attorney-Client Relationship.</strong> Contacting Emilia through this page or by email does not create an attorney-client relationship. Such a relationship is formed only upon a signed written fee agreement.</div>
@@ -781,15 +876,52 @@
 <script>
 (function () {
   "use strict";
-  var TO = "emilia@antonyanmiranda.com";
-  var QR_TEXT = "mailto:emilia@antonyanmiranda.com?subject=Direct%20Case%20Inquiry%20for%20Emilia%20Arutunian";
+  var TO = "arutunianemilia@gmail.com";
+  var QR_TEXT = "mailto:arutunianemilia@gmail.com?subject=Direct%20Case%20Inquiry%20for%20Emilia%20Arutunian";
 
   /* ---------- Source tagging ---------- */
   var srcRaw = "";
   try { srcRaw = (new URLSearchParams(window.location.search).get("src") || "").toLowerCase().trim(); } catch (e) {}
-  var SOURCE = srcRaw === "ig" ? "Instagram" : srcRaw === "li" ? "LinkedIn" : "Direct";
+  var SOURCE = srcRaw === "ig" ? "Instagram" : srcRaw === "li" ? "LinkedIn" : srcRaw === "fb" ? "Facebook" : "Direct";
   var srcPill = document.getElementById("srcPill");
   if (srcPill) srcPill.textContent = "Referral source: " + SOURCE;
+
+  /* ---------- Case type (Employment Law / Personal Injury) ---------- */
+  var caseSel = $("caseType");
+  var empBlock = $("empBlock");
+  var piBlock = $("piBlock");
+  var DOC_HELP = {
+    employment: "PDF, DOC, DOCX, JPG, PNG, or HEIC. For example: offer letter, severance agreement, PIP, termination notice, or HR emails/texts.",
+    pi: "PDF, DOC, DOCX, JPG, PNG, or HEIC. For example: police or incident report, photos of the scene, vehicles, or injuries, medical records or ER discharge papers, or insurance letters."
+  };
+  var CASE_LABEL = { employment: "Employment Law", pi: "Personal Injury" };
+  function isPI() { return caseSel.value === "pi"; }
+  function setBlockActive(block, active) {
+    block.hidden = !active;
+    block.disabled = !active;
+    Array.prototype.forEach.call(block.querySelectorAll("input, select, textarea"), function (el) { el.disabled = !active; });
+  }
+  function applyCaseType() {
+    var pi = isPI();
+    setBlockActive(empBlock, !pi);
+    setBlockActive(piBlock, pi);
+    var ef = $("employerField");
+    ef.hidden = pi;
+    $("employer").disabled = pi;
+    $("docHelp").textContent = pi ? DOC_HELP.pi : DOC_HELP.employment;
+    setErr($("piType"), "errPiType", false);
+  }
+  (function initCaseFromUrl() {
+    var v = "";
+    try {
+      var p = new URLSearchParams(window.location.search);
+      v = (p.get("case") || p.get("type") || "").toLowerCase().trim();
+    } catch (e) {}
+    if (v === "pi" || v === "personal-injury" || v === "personalinjury" || v === "injury") caseSel.value = "pi";
+    else if (v === "employment" || v === "emp" || v === "employment-law") caseSel.value = "employment";
+  })();
+  caseSel.addEventListener("change", applyCaseType);
+  $("piType").addEventListener("change", function () { if (this.value) setErr(this, "errPiType", false); });
 
   /* ---------- Helpers ---------- */
   function $(id) { return document.getElementById(id); }
@@ -838,7 +970,9 @@
   ];
   function buildSummary() {
     var L = [];
+    var pi = isPI();
     L.push("DIRECT CASE INQUIRY FOR EMILIA ARUTUNIAN");
+    L.push("Case Type: " + (pi ? "Personal Injury (PI)" : "Employment Law"));
     L.push("Referral source: " + SOURCE);
     L.push("");
     L.push("CONTACT");
@@ -846,14 +980,28 @@
     L.push("Email: " + val("email"));
     L.push("Phone: " + (val("phone") || "Not provided"));
     L.push("Preferred Language: " + val("language"));
-    L.push("Employer Name: " + (val("employer") || "Not provided"));
+    if (!pi) L.push("Employer Name: " + (val("employer") || "Not provided"));
     L.push("City in California: " + (val("city") || "Not provided"));
     L.push("");
-    L.push("QUICK SCREENING");
-    QUESTIONS.forEach(function (q, i) { L.push((i + 1) + ". " + q[1] + " " + radio(q[0])); });
-    L.push("");
-    L.push("WHAT HAPPENED");
-    L.push(val("summary") || "Not provided");
+    if (!pi) {
+      L.push("QUICK SCREENING");
+      QUESTIONS.forEach(function (q, i) { L.push((i + 1) + ". " + q[1] + " " + radio(q[0])); });
+      L.push("");
+      L.push("WHAT HAPPENED");
+      L.push(val("summary") || "Not provided");
+    } else {
+      L.push("PERSONAL INJURY DETAILS");
+      L.push("1. Type of incident: " + (val("piType") || "Not answered"));
+      L.push("2. Date of incident: " + (val("piDate") || "Not provided"));
+      L.push("3. City / County in California: " + (val("piLocation") || "Not provided"));
+      L.push("4. Were you injured, and have you received medical treatment? " + radio("piMed"));
+      L.push("5. Was a police or incident report filed? " + radio("piReport"));
+      L.push("6. Has an insurance company contacted you or offered a settlement? " + radio("piIns"));
+      L.push("7. Do you currently have an attorney for this incident? " + radio("piAtt"));
+      L.push("");
+      L.push("WHAT HAPPENED & INJURIES");
+      L.push(val("piSummary") || "Not provided");
+    }
     L.push("");
     L.push("DOCUMENTS TO ATTACH");
     if (selectedFiles.length) {
@@ -883,22 +1031,25 @@
     var nameOk = val("fullName").length > 0;
     var emailOk = validEmail(val("email"));
     var ackOk = $("ack").checked;
+    var piTypeOk = !isPI() || val("piType").length > 0;
+    setErr($("piType"), "errPiType", !piTypeOk);
     setErr($("fullName"), "errName", !nameOk);
     setErr($("email"), "errEmail", !emailOk);
     setErr(null, "errAck", !ackOk);
     if (!nameOk) { $("fullName").focus(); return; }
     if (!emailOk) { $("email").focus(); return; }
+    if (!piTypeOk) { $("piType").focus(); return; }
     if (!ackOk) { $("ack").focus(); return; }
 
     currentSummary = buildSummary();
-    var subject = "Direct Case Inquiry for Emilia Arutunian - " + val("fullName") + " (" + SOURCE + ")";
+    var subject = "[" + CASE_LABEL[isPI() ? "pi" : "employment"] + "] Direct Case Inquiry for Emilia Arutunian - " + val("fullName") + " (" + SOURCE + ")";
     $("mailtoBtn").href = "mailto:" + TO + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(currentSummary);
     $("summaryBox").textContent = currentSummary;
     $("confirmSrc").textContent = "Referral source: " + SOURCE;
     $("confirmAttachText").innerHTML = selectedFiles.length
       ? "<strong>Reminder:</strong> please attach your selected document" + (selectedFiles.length > 1 ? "s" : "") + " (" +
         selectedFiles.map(function (f) { return escapeHtml(f.name); }).join(", ") + ") in your email app before hitting Send. They were not uploaded."
-      : "<strong>Reminder:</strong> if you have relevant documents (termination letter, severance agreement, PIP, leave paperwork), please attach them in your email app before hitting Send.";
+      : "<strong>Reminder:</strong> if you have relevant documents (" + (isPI() ? "police or incident report, photos, medical records, insurance letters" : "offer letter, severance agreement, PIP, termination notice, HR emails/texts") + "), please attach them in your email app before hitting Send.";
     $("copyStatus").textContent = "";
     $("copyLabel").textContent = "Copy Inquiry Summary";
 
@@ -981,6 +1132,7 @@
     new IntersectionObserver(function (en) { intakeVisible = en[0].isIntersecting; updateSticky(); }, { threshold: 0.05 }).observe($("intake"));
   }
 
+  applyCaseType();
   $("year").textContent = String(new Date().getFullYear());
 })();
 </script>
